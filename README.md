@@ -29,8 +29,14 @@ BSc Computer Engineering at Bülent Ecevit University (TR) · Exchange semester 
 
 ### Merged
 - **[`Adyen/adyen-node-api-library#1796`](https://github.com/Adyen/adyen-node-api-library/pull/1796)** — `TerminalCloudAPI` endpoint configuration validation and unit tests (Node 18/20/22).
+- **[`NandhaKishorM/laya#1440`](https://github.com/NandhaKishorM/laya/pull/1440)** — Named `ValueError` / `ArgumentException` refusal for wide integers (`> float64`) in `binning_map` calibration across Python (`laya`) and .NET (`Laya`), merged into `v0.4.21`.
 
 ### Open / Under Review
+- **[`weaviate/weaviate-python-client#2232`](https://github.com/weaviate/weaviate-python-client/pull/2232)** — Go zero `time.Time` (`0001-01-01T00:00:00.000Z`) normalization to `None` in `BackupListReturn.completed_at` and `ExportStatusReturn.completed_at` with unit tests.
+- **[`qdrant/qdrant-client#1655`](https://github.com/qdrant/qdrant-client/pull/1655)** — Vector dimension validation for `MultiNaiveFeedbackQuery` in local mode (`LocalCollection.search`) with congruence tests.
+- **[`huggingface/smolagents#3099`](https://github.com/huggingface/smolagents/pull/3099)** — Reset `_SimpleResultParser.current` on `<a class="result-link">` in `DuckDuckGoSearchTool` so snippetless links cannot leak `href` into subsequent results.
+- **[`dlt-hub/dlt#4618`](https://github.com/dlt-hub/dlt/pull/4618)** — Strip leading UTF-8 BOM (`U+FEFF`) at GCP Service Account and OAuth serialized JSON parsing boundaries.
+- **[`supabase/supabase-js#2797`](https://github.com/supabase/supabase-js/pull/2797)** — Preserve non-ASCII headers in `fetchWithAuth` normalization with unit tests.
 - **[`Adyen/adyen-dotnet-api-library#1885`](https://github.com/Adyen/adyen-dotnet-api-library/pull/1885)** — `bool` and `Guid` null guards in OpenAPI `JsonConverter.mustache` across 25 generated models in 9 APIs (68 new tests).
 - **[`Adyen/adyen-python-api-library#511`](https://github.com/Adyen/adyen-python-api-library/pull/511)** — PAL service URL version handling in `_set_url_version` with unit tests.
 - **[`apify/apify-sdk-python#1194`](https://github.com/apify/apify-sdk-python/pull/1194)** — Deprecated `exit_code` and `status_message` in `Actor.__init__` with warnings and tests.
