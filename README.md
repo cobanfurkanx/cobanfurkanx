@@ -13,12 +13,12 @@ Final-year BSc Computer Engineering at Bülent Ecevit University (TR, June 2027)
 
 ## API, SDK & Open Source Contributions
 
-### Merged & Approved
+### Merged Upstream PRs (5)
 - **[`Adyen/adyen-node-api-library#1796`](https://github.com/Adyen/adyen-node-api-library/pull/1796)** *(Merged)* — `TerminalCloudAPI` endpoint configuration validation and Node 18/20/22 unit tests.
+- **[`apify/apify-client-python#1244`](https://github.com/apify/apify-client-python/pull/1244)** *(Merged)* — Opt-in exponential-backoff retries and rate-limit handling for unprocessed requests in `batch_add_requests` with sync/async unit tests.
 - **[`apify/apify-client-python#1228`](https://github.com/apify/apify-client-python/pull/1228)** *(Merged)* — Exposed request statistics via `ApifyClient.stats` (`ClientStatistics`) across sync/async and custom HTTP clients.
 - **[`ScaDS/KGpipe#23`](https://github.com/ScaDS/KGpipe/pull/23)** *(Merged)* — Lazy-loaded heavy ML/LLM dependencies (`torch`, `gliner`, `transformers`) in `kgpipe_llm` with AST import-isolation regression tests.
 - **[`NandhaKishorM/laya#1440`](https://github.com/NandhaKishorM/laya/pull/1440)** *(Merged)* — Wide-integer (`> float64`) calibration `binning_map` validation across Python and .NET (`v0.4.21`).
-- **[`apify/apify-client-python#1244`](https://github.com/apify/apify-client-python/pull/1244)** *(Approved)* — Exponential-backoff retries and rate-limit handling for unprocessed requests in `batch_add_requests` with sync/async unit tests.
 
 ### Active API & Platform PRs
 [`mollie/mollie-api-python#399`](https://github.com/mollie/mollie-api-python/pull/399) · [`Giskard-AI/giskard-oss#2971`](https://github.com/Giskard-AI/giskard-oss/pull/2971) · [`langwatch/langwatch#9813`](https://github.com/langwatch/langwatch/pull/9813) · [`rossumai/deployment-manager#188`](https://github.com/rossumai/deployment-manager/pull/188) · [`e2b-dev/code-interpreter#368`](https://github.com/e2b-dev/code-interpreter/pull/368) · [`keboola/ai-kit#175`](https://github.com/keboola/ai-kit/pull/175) · [`Adyen/adyen-dotnet-api-library#1885`](https://github.com/Adyen/adyen-dotnet-api-library/pull/1885) · [`Adyen/adyen-node-api-library#1820`](https://github.com/Adyen/adyen-node-api-library/pull/1820) · [`Adyen/adyen-python-api-library#511`](https://github.com/Adyen/adyen-python-api-library/pull/511) · [`supabase/supabase-js#2797`](https://github.com/supabase/supabase-js/pull/2797) · [`dlt-hub/dlt#4618`](https://github.com/dlt-hub/dlt/pull/4618) · [`qdrant/qdrant-client#1655`](https://github.com/qdrant/qdrant-client/pull/1655) · [`crate/cratedb-toolkit#926`](https://github.com/crate/cratedb-toolkit/pull/926) · [`gooddata/gooddata-python-sdk#1865`](https://github.com/gooddata/gooddata-python-sdk/pull/1865) · [`iyzico/iyzipay-python#108`](https://github.com/iyzico/iyzipay-python/pull/108) · [`craftgate/craftgate-python-client#49`](https://github.com/craftgate/craftgate-python-client/pull/49)
